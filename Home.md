@@ -10,3 +10,4 @@ Kermit is a computer file transfer/management protocol and a set of communicatio
 We need to use Kermit to help us connect with Nitrogen6X.
 
 **Questions about the topic or our lab**:
+I wonder what is the benefit of using SDcard to start the board.
