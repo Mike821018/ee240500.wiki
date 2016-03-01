@@ -16,3 +16,5 @@
 　　我們會利用GCC這個cross-compiler，將Helloworld這個code轉到我們的板子上面去執行，並且利用他去修改板子上的Kernel與root filesystem。而後會利用CMake將OpenCV跨平台到板子上。
 
 ## **Questions about the topic or our lab**
+
+　　PRJROOT的意義是什麼？跟Linux系統下的root有什麼差別呢？
