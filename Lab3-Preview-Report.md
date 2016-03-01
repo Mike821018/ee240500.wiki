@@ -1,0 +1,15 @@
+**Topics**
+
+1.Cross-compiler toolchain
+2.CMake
+
+**Introduction**
+
+　　Cross-compiler是指可以產生讓別的平台可以執行之程式的編譯器。若想將多平台整合於一台機器上面，這種編譯器是不可或缺的，尤其是整合那些沒有OS的平台，例如微處理機、或這堂課所用到的嵌入式系統。
+2.CMake
+
+**Related part of the lab**
+
+
+
+**Questions about the topic or our lab**
