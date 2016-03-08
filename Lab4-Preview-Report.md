@@ -10,7 +10,7 @@
 
 ## **Related part of the lab**
 
-　　我們會利用NFS將檔案掛載到板子上，然後再利用掛載的檔案啟動板子。
+　　我們首先建立一個NFS的server，而後利用NFS將檔案掛載到板子上，接著再利用掛載的檔案啟動板子。
 
 ## **Questions about the topic or our lab**
 
