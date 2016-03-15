@@ -17,4 +17,4 @@
 
 ## **Questions about the topic or our lab**
 
-　　
+　　希望上課能夠稍微提一下WF在我們lab的架構下是怎麼樣運作的，還是不太清楚。
