@@ -13,8 +13,8 @@
 
 ## **Related part of the lab**
 
-　　
+　　我們會利用GDB這個debugger來為一些example code進行debug，並嘗試一些基本的功能。之後透過QEMU來在板子上為code debug。
 
 ## **Questions about the topic or our lab**
 
-　　
+　　有點搞不太清楚emulator模擬的關係，希望可以解釋一下。
