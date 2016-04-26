@@ -17,4 +17,4 @@
 
 ## **Questions about the topic or our lab**
 
-　　。
+　　想了解一下.ko這個副檔名有什麼特殊的意思？
